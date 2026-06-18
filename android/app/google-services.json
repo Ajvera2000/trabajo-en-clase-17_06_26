@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "667598405830",
+    "project_id": "trabajo-ca407",
+    "storage_bucket": "trabajo-ca407.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:667598405830:android:c2bf48ecbb12bc04a057c7",
+        "android_client_info": {
+          "package_name": "com.example.trabajo_en_clase"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDcIgROXrn_wbWPQrdPOTpOs4y36YwUV8U"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
